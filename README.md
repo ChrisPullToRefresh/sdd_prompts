@@ -53,6 +53,8 @@ edit the create constitution skill:
 break roadmap.md into small phases leading up to the first versior
 ```
 
+## Feature Specification
+
 ### Create the feature-specification skill
 
 ```
@@ -62,7 +64,7 @@ Create a skill named feature-spec that scaffolds the spec for the next unstarted
 - Creates a branch and specs/YYYY-MM-DD-feature-name/(requirements, plan, validation).md, ensures every feature task pairs with a test task, commits, pushes, and opens a draft PR gated on the project's GitHub
 Actions CI checks. Use only when called directly.
 ```
-## Feature Implentation
+## Feature Implementation
 
 ### Create the feature-implentation skill
 
