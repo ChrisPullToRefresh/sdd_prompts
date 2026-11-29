@@ -66,7 +66,7 @@ Actions CI checks. Use only when called directly.
 ```
 ## Feature Implementation
 
-### Create the feature-implentation skill
+### Create the feature-implementation skill
 
 ```
 Create a skill named feature-implement:
