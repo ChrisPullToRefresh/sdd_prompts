@@ -81,5 +81,7 @@ Create a skill named feature-implement:
 
 ```
 Create a skill called align:
-Audit the constitution docs (mission.md, tech-stack.md, roadmap.md) and every feature-spec under spec/ for contradictions, stale claims, and scope drift. Use AskUserQuestion to resolve any issues that arise. Use only when called directly.
+Audit the constitution docs (mission.md, tech-stack.md, roadmap.md) and every feature-spec under spec/ for
+contradictions, stale claims, and scope drift. Use AskUserQuestion to resolve any issues that arise. Use
+only when called directly.
 ```
