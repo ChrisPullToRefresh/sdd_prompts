@@ -50,6 +50,5 @@ Never commit directly to main. Interview the user about their desired workflow f
 
 ```
 edit the create constitution skill:
-
 break roadmap.md into small phases leading up to the first versior
 ```
