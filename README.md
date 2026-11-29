@@ -31,6 +31,6 @@ A web app that records the movement of garbage in and out of a processing facili
 - Ask me to pick a single accent color and a font from Google Fonts up front, so it feels intentional.
 
 Notes:
-- Arin (CEO) says this must be a mobile friendly app, since data entry will be done in the field. But data analysis will be done with mobile primarily.
+- Arin (CEO) says this must be a mobile friendly app, since data entry will be done in the field. But data analysis will be done on desktop primarily.
 - Post version 1.0, we want to integrate this with an IoT framework to avoid manually entering weights. Viam?
 ```
