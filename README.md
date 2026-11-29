@@ -59,6 +59,6 @@ break roadmap.md into small phases leading up to the first versior
 Create a skill named feature-spec that scaffolds the spec for the next unstarted phase on the roadnap
 - Read spec/roadmap.md, spec/mission.md, and spec/tech-stack.md
 - Asks exactly three grouped questions (scope, key decisions, validation) via AskUserQuestion before writing anything
--	Creates a branch and specs/YYYY-MM-DD-feature-name/(requirements, plan, validation).md, ensures every feature task pairs with a test task, commits, pushes, and opens a draft PR gated on the project's GitHub
+- Creates a branch and specs/YYYY-MM-DD-feature-name/(requirements, plan, validation).md, ensures every feature task pairs with a test task, commits, pushes, and opens a draft PR gated on the project's GitHub
 Actions CI checks. Use only when called directly.
 ```
