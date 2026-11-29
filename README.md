@@ -23,7 +23,7 @@ A web app that records the movement of garbage in and out of a processing facili
 - When feedstock moves into a facility, we record the weight in kilograms of the feedstock and the name of the feedstock producer.
 - We record when processed feedstock leaves the facility to go to a sequestration site - we record the weight of the processed garbage and the name of the sequestration site.
 - Feedstock producers and sequestration sites are selected from dropdown lists when recording weights.
-- There are separate pages for creating new feedstock producers and sequestration sites.
+- There are separate CRUD pages for new feedstock producers and sequestration sites.
 - This is a Next.js app using TypeScript and Tailwind.
 - Use shadcn/ui for all components, Follow a clean, minimal aesthetic with consistent spacing, a neutral color palette, and generous whitespace.
 - Use Tailwind's default type scale, rounded corners, and subtle shadows.
