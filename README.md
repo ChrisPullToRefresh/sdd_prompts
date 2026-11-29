@@ -85,3 +85,6 @@ Audit the constitution docs (mission.md, tech-stack.md, roadmap.md) and every fe
 contradictions, stale claims, and scope drift. Use AskUserQuestion to resolve any issues that arise. Use
 only when called directly.
 ```
+```
+create a skill called critique that detects deviation from industry best practices
+```
