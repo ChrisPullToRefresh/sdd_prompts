@@ -74,3 +74,12 @@ Create a skill named feature-implement:
 - Implements the phase from the active spec's plan.md, honoring requirement.md's scope/decisions and verifying against validation.md before reporting the phase done.
 - Use only when called directly (e.g., "run feature-implement", "/feature-implement")
 ```
+
+## mAdvanced Feature Implementation
+
+### Align and Critique
+
+```
+Create a skill called align:
+Audit the constitution docs (mission.md, tech-stack.md, roadmap.md) and every feature-spec under spec/ for contradictions, stale claims, and scope drift. Use AskUserQuestion to resolve any issues that arise. Use only when called directly.
+```
