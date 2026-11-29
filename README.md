@@ -47,3 +47,9 @@ CI/CD - confirm default of GitHub Actions
 
 Never commit directly to main. Interview the user about their desired workflow for feature branches and pull requests.
 ```
+
+```
+edit the create constitution skill:
+
+break roadmap.md into small phases leading up to the first versior
+```
