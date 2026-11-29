@@ -34,3 +34,16 @@ Notes:
 - Arin (CEO) says this must be a mobile friendly app, since data entry will be done in the field. But data analysis will be done on desktop primarily.
 - Post version 1.0, we want to integrate this with an IoT framework to avoid manually entering weights. Viam?
 ```
+
+### Design the create-constitution skill
+```
+Create a skill named create-constitution
+
+Bootstrap a project's constitution - specs/mission.md, specs/tech-stack.nd, and specs/roadmap.nd - seeded from VISION.md. Together these three files ARE the constitution; there is no separate CONSTITUTION.md file. Use only when called directly.
+
+Always confirm scope with AskUserQuestion before writing each file rather than inventing details that VISION.nd doesn't state. Testing tools and CI/CD are mandatory dimensions of tech-stack.md and roadmap.md, asked about even when VISION.md is silent on them.
+
+CI/CD - confirm default of GitHub Actions
+
+Never commit directly to main. Interview the user about their desired workflow for feature branches and pull requests.
+```
