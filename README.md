@@ -75,7 +75,7 @@ Create a skill named feature-implement:
 - Use only when called directly (e.g., "run feature-implement", "/feature-implement")
 ```
 
-## mAdvanced Feature Implementation
+## Advanced Feature Implementation
 
 ### Align and Critique
 
