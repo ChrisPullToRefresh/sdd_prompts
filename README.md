@@ -123,3 +123,10 @@ This is coming together really great, and I’m very excited to see it take shap
 
 Arin Crumley
 ```
+
+```
+create a new skill plan-new-version that takes a feedback folder as an argument (e.g. specs/vision0.2/) and updates the constitution - specs/ mission.md, specs/tech-stack.md, specs/roadmap-md - to plan the next version.
+- Synthesizes the feedback into discrete proposed changes, then walks through them one at a time via AskUserQuestion (never batched), mirroring align's one-finding-one-question discipline.
+- Only touches the constitution, not individual spec folders - feature-spec still turns a resulting roadmap phase into an implementable spec.
+- Use only when called directly, e.g. "/plan-new-version specs/v2_docs" or "plan the next version from this feedback folder".
+```
