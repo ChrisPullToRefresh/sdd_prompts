@@ -130,3 +130,11 @@ create a new skill plan-new-version that takes a feedback folder as an argument 
 - Only touches the constitution, not individual spec folders - feature-spec still turns a resulting roadmap phase into an implementable spec.
 - Use only when called directly, e.g. "/plan-new-version specs/v2_docs" or "plan the next version from this feedback folder".
 ```
+
+### SDD with Legacy Projects
+```
+I am bringing this legacy project into a spec-driven development workflow.
+there are no specs yet except for the @specs/vision0.2/
+run create-constitution to create the constitution based on the project's existing
+code. For the roadmap, refer to @specs/vision0.2/
+```
